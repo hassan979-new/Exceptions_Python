@@ -18,14 +18,21 @@ Cette série de projets Python explore les exceptions personnalisées, la valida
 projets/
 ├── Exercice1/
 │   ├── compte_bancaire.py
+│   ├── app.log
 │   └── main.py
 ├── Exercice2/
 │   ├── evenement.py
+│   ├── erreur.log
 │   └── main.py
 ├── Exercice3/
 │   ├── csv_reader.py
 │   ├── articles.csv
+│   ├── articles2.csv
+│   ├── articles3.csv
+│   ├── articles4.csv
+│   ├── articles5.csv
 │   └── main.py
+│   ├── erreurs.log
 │   └── tests_csv.py
 └── README.md
 ````
@@ -114,12 +121,26 @@ Programme principal
 ## 🖥️ Example Execution
 
 
-### Suivi des Scripts des Développeurs :
+### Exercice1 :
+##### MontantNegatifException:
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/da8b5f29-ad73-42d2-981d-104f3941e0b2" />
+##### SoldeInsuffisantException:
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/0b891735-7868-4755-af70-dcc4a6275f1e" />
+###  Exercice2 : 
+##### NomClientInvalideException :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/677fd6be-5de7-436c-9bd4-8a62447c29af" />
+##### NombreInvalideException :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/cbaed753-1729-453d-b499-5a29b6c5c0b7" />
+##### CapaciteDepasseeException :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/91e52bf2-3cd5-4ad3-8a12-8df74d65a5cb" />
 
-### Gestion des Machines et Employés (JDBC en Couches) : 
-
-
-
+###  Exercice3 : 
+##### articles.csv :
+- <img width="480" height="209" alt="image" src="https://github.com/user-attachments/assets/5824bc14-ced6-435a-8c7b-31d098e2aadc" />
+##### main :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/ed42e654-cc39-4e6c-944d-acc750c26383" />
+##### test :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/1014f649-b8c7-4299-8ff0-d4f4196585ea" />
 ## 💡 Concepts Practiced
 
 - Créer des exceptions personnalisées pour gérer des cas métier spécifiques
