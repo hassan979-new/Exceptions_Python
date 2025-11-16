@@ -1,0 +1,8 @@
+ERROR:root:ReservationException
+Traceback (most recent call last):
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice2\main.py", line 9, in <module>
+    event.reserver("mohammed",70)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice2\evenement.py", line 24, in reserver
+    raise CapaciteDepasseeException("Capacité dépassée.")
+evenement.CapaciteDepasseeException: Capacité dépassée.

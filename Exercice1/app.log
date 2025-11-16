@@ -1,0 +1,8 @@
+ERROR:__main__:Ereur!
+Traceback (most recent call last):
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice1\main.py", line 10, in <module>
+    compte.deposer(-23)
+    ~~~~~~~~~~~~~~^^^^^
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice1\compte_bancaire.py", line 16, in deposer
+    raise MontantNegatifException("Montant insuffisant pour ce deposer.")
+compte_bancaire.MontantNegatifException: Montant insuffisant pour ce deposer.

@@ -1,0 +1,7 @@
+ERROR:root:Le fichier 'xercice3/articles.csv' est introuvable
+Traceback (most recent call last):
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice3\main.py", line 8, in <module>
+    articles = csvReader.charger_csv(chemin)
+  File "c:\Users\HP\Desktop\python\Exceptions\Exercice3\csv_reader.py", line 16, in charger_csv
+    raise FichierIntrouvableException(f"Le fichier '{chemin}' est introuvable")
+csv_reader.FichierIntrouvableException: Le fichier 'xercice3/articles.csv' est introuvable
